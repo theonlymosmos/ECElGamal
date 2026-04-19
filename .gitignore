@@ -1,0 +1,7 @@
+*.class
+
+# Keep the public repository focused on the EC-ElGamal Java implementation.
+*.pdf
+*tcp*.py
+task*.py
+assignment_*.java
